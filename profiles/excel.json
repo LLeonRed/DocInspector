@@ -1,0 +1,17 @@
+{
+  "rules": {
+    "cell": {
+      "font_name": "Times New Roman",
+      "font_size": 12,
+      "alignment": "center",
+      "bold": false,
+      "italic": false,
+      "color": "000000",
+      "wrap_text": true
+    }
+  },
+  "required_sections": [],
+  "detect_data": true,
+  "data_rules": [],
+  "forbidden_words": []
+}
