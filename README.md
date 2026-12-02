@@ -70,16 +70,6 @@ python main.py
 
 Ошибки данных отображаются в отчёте с адресом, ожидаемым типом и фактическим значением. Автоисправление меняет оформление, но не подставляет неизвестные числа, формулы или текст. Такие ошибки останутся в отчёте и потребуют ручного исправления. В JSON используются `data_rules`, `detect_data`, `forbidden_words` и `summary.data_errors`.
 
-## CLI
-
-```bash
-python main.py examples/word_with_errors.docx --sample examples/word_sample.docx --fix
-python main.py examples/word_with_errors.docx --profile examples/word_profile.json --fix fixed.docx --output result.json
-python main.py examples/excel_with_errors.xlsx --sample examples/excel_sample.xlsx --save-profile inferred.json --output report.json
-```
-
-`--fix` без пути выбирает свободное имя рядом с оригиналом. Код выхода: 0 — проверенные правила соблюдены, 1 — имеются ошибки, предупреждения проверки или непроверенные параметры, 2 — ошибка обработки. JSON-отчёт содержит фактически применённый профиль `profile_used`, результаты проверки, поабзацное выравнивание и, при исправлении, статистику до/после и путь к копии.
-
 ## Архитектура
 
 - `documents.py`: чтение и изменение одних и тех же объектов DOCX/XLSX; PDF только чтение.
